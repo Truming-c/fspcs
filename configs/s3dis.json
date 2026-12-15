@@ -1,0 +1,58 @@
+{
+  "dataset": "s3dis",
+  "class_names": [
+    "ceiling",
+    "floor",
+    "wall",
+    "beam",
+    "column",
+    "window",
+    "door",
+    "table",
+    "chair",
+    "sofa",
+    "bookcase",
+    "board",
+    "clutter"
+  ],
+  "folds": [
+    [
+      3,
+      11,
+      10,
+      0,
+      8,
+      4
+    ],
+    [
+      6,
+      1,
+      9,
+      7,
+      2,
+      5
+    ]
+  ],
+  "channels": [
+    36,
+    72,
+    144,
+    288,
+    432
+  ],
+  "representation": "layer3",
+  "dimension": 288,
+  "epochs": 5,
+  "train_seed": 20261125,
+  "subset_seed": 20261121,
+  "encoder_seed": 20261119,
+  "eval_seed": 123,
+  "encoder_sha256": "3d7afb731771556ebdf20abd1b6a1f022d9b9f105db8446f5eff02037f7fceb9",
+  "coseg_sha256": {
+    "blocks": "b2c94d82703605874609d14b83ce1c82b74db38a09545b0767de7aec02f29bb3",
+    "voxel": "dac4bba743645fe232c22968af0d2d4d391e913477ce0b9679eefa4ca8f0fc14",
+    "prepare": "efe1b19db0d0cc0d22317018e7f7cfba5e68ea23ff3a661593380e5a441ca45c",
+    "s3dis": "355d9b2dbbce66576161ee13e377fbfd11193de7b805ebd61cfaf7154c9ff7c5"
+  },
+  "novel_block_count": 7547
+}
